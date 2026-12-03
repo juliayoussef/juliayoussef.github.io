@@ -6,7 +6,7 @@
     {% if entry.note %}<p class="cv-entry-note">{{ entry.note }}</p>{% endif %}
   </div>
   <div class="cv-entry-body">
-    <h3>{{ entry.name }}</h3>
+    <h3>{% if entry.url %}<a href="{{ entry.url }}">{{ entry.name }}</a>{% else %}{{ entry.name }}{% endif %}</h3>
     <p class="cv-role">{{ entry.position }}</p>
     {% if entry.summary %}<p class="cv-project-title">{{ entry.summary }}</p>{% endif %}
     {% if entry.highlights.size > 0 %}

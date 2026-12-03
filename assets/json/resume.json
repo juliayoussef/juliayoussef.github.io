@@ -6,7 +6,7 @@
     "email": "juliayoussef@outlook.com",
     "phone": "(443) 422-8015",
     "url": "https://juliayoussef.github.io/",
-    "summary": "Quantitative paleobiology, macroevolution, functional morphology, ecological diversity, phylogenetic comparative methods, and the evolution of organismal form and ecological strategies",
+    "summary": "Geophysical Sciences graduate focused on quantitative paleobiology, macroevolution, and ecological niche evolution through time; integrating morphological, ecological, and stratigraphic data; scientific communication and visualization",
     "location": {
       "city": "Chicago",
       "region": "Illinois",
@@ -42,37 +42,40 @@
     {
       "name": "Slater Lab",
       "position": "Research Assistant",
+      "url": "https://geosci.uchicago.edu/",
       "location": "Chicago, IL",
+      "startDate": "2024-06-01",
       "dateText": "Jun. 2024 – Current",
-      "highlights": [],
       "projects": [
         {
           "name": "Pterosaur Phylogenetics",
-          "status": "Thesis; manuscript in progress",
           "highlights": [
-            "Conducted independent investigation on whether persistent disagreements among pterosaur phylogenetic hypotheses produced by semi-independent datasets persist when reanalyzed under standardized parsimony and Bayesian approaches",
+            "Investigated whether persistent disagreements among pterosaur phylogenetic hypotheses produced by semi-independent datasets persist when reanalyzed under standardized parsimony and Bayesian approaches",
             "Designed analysis workflow that restructures and standardizes published morphological datasets, relates taxa with PBDB occurrence records for use in tip-dated tree models or stratigraphic metric measures and processes resulting tree samples for reproducible cross-dataset and cross-method comparisons",
             "Developed TNT tree-search script and specified model assumptions, prior distributions, and analysis settings for RevBayes",
-            "Quantified changes in topological agreement across dataset x method combinations using pairwise Generalized Robinson-Foulds distances visualized in tree space; stratigraphic congruence metrics, named-clade recoveries, and Kendall-Colijn medoid trees used as complementary measures",
-            "Found substantial differences persisted under standardized inference approaches, though tip-dated distributions as provisionally more similar than under parsimony, per dataset"
-          ]
+            "Quantified changes in topological agreement across dataset x method combinations using pairwise Generalized Robinson-Foulds distances (following Llabres et al. 2023), visualized in tree space; stratigraphic congruence metrics used as a complementary measure",
+            "Generated representative medoid trees by minimizing Kendall-Colijn distances to compare the specific clade arrangements across dataset x method combinations"
+          ],
+          "status": "Thesis; manuscript in progress"
         },
         {
           "name": "Quantitative Ecology of Mammalian Herbivores",
           "highlights": [
-            "Investigated approaches to representing mammalian diet as a multivariate ecological trait for cross-taxon comparison, beyond broad browser—grazer or herbivory—carnivory continua.",
+            "Investigated how mammalian diet can be represented as a multivariate ecological trait for cross-taxon comparison, beyond broad browser—grazer or herbivory—carnivory continua.",
             "Constructed dietary classes to capture variation in consumed items across primary ecological studies on mammalian herbivores, manually scoring ~100 studies spanning ~30 taxa into a ranked diet matrix; applied polychoric PCA and Jaccard clustering to evaluate whether the resultant structure resembled intuitive consumer dietary guilds",
             "Compiled and minimally standardized author-reported dietary items for use in correspondence analysis, identifying both rare and commonly used dietary terms and producing an alternative representation of taxon dietary niches.",
             "Identified limitations in comparing dietary niches in extant herbivores arising from heterogeneous terminology, measurements, author-defined food categories, and inconsistent reporting of ecological context and dietary item importance",
-            "Developing a structured ecological-data framework for manual- and “human-in-the-loop” AI-assisted literature extraction, formatting taxon, dietary item, qualifiers, and source evidence into standardized versions for cross-study or downstream comparative analyses"
+            "Worked on developing a structured ecological-data framework for manual- and “human-in-the-loop” AI-assisted literature extraction, formatting taxon, dietary item, qualifiers, and source evidence into standardized versions for cross-study or downstream comparative analyses"
           ]
         }
       ]
     },
     {
       "name": "Sereno Fossil Lab",
-      "position": "Volunteer; Summer Student Lab Technician",
+      "position": "Volunteer, Summer Student Lab Technician",
+      "url": "https://paulsereno.uchicago.edu/",
       "location": "Chicago, IL",
+      "startDate": "2021-09-01",
       "dateText": "Sep. 2021 – Dec. 2024; Jul. 2026 – Current",
       "highlights": [
         "Prepped fossil vertebrate specimens using traditional tools (airscribes, picks) and stabilization techniques (B72); assisted with lab organization, fossil packing, and cataloging",
@@ -84,7 +87,10 @@
     {
       "name": "Webster Lab",
       "position": "Metcalf Intern",
+      "url": "https://geosci.uchicago.edu/",
       "location": "Chicago, IL",
+      "startDate": "2024-02-01",
+      "endDate": "2024-09-30",
       "dateText": "Feb. 2024 – Sep. 2024",
       "highlights": [
         "Performed delicate cleaning, staining, mounting, and photography of dozens of fragile, siliceous, mm-scale eodiscid trilobite cranidia for use in geometric morphometric and biostratigraphic analyses"
@@ -94,11 +100,56 @@
     {
       "name": "Deep Skies Lab",
       "position": "Metcalf Intern",
+      "url": "https://deepskieslab.com/",
       "location": "Chicago, IL",
+      "startDate": "2023-02-01",
+      "endDate": "2023-10-31",
       "dateText": "Feb. 2023 – Oct. 2023",
       "highlights": [
         "Contributed to collaborative simulation-based-inference project relating cosmological parameters, dark matter halos in galaxy clusters, and observed thermal Sunyaev-Zel’dovich effects in the Cosmic Microwave Background",
         "Developed and tested regression, classification, and general machine learning techniques for simulated astrophysical data; presented project methods and rationale to Deep Skies collaborators and Fermilab researchers"
+      ]
+    }
+  ],
+  "community": [
+    {
+      "name": "Phoenix Farms NFP",
+      "position": "Board Member",
+      "url": "https://www.phoenixfarmschicago.org/",
+      "location": "Chicago, IL",
+      "startDate": "2026-05-01",
+      "dateText": "May 2026 – Current",
+      "highlights": [
+        "Contribute to development and maintenance of a community food forest supplying produce to the local community",
+        "Designed an ecologically-informed site layout for grant-funded planting of 12 fruit and nut trees based on canopy size, light, species interactions, and long-term management; collaborating with plot owners to work around constraints",
+        "Built site infrastructure and created public-facing FAQs for community partners and volunteers"
+      ]
+    },
+    {
+      "name": "Liew House",
+      "position": "Resident Assistant",
+      "url": "https://housing.uchicago.edu/",
+      "location": "Chicago, IL",
+      "startDate": "2023-09-01",
+      "endDate": "2025-06-30",
+      "dateText": "Sep. 2023 – Jun. 2025",
+      "highlights": [
+        "Supported a residential community of ~100 students through weekly social programming, conflict mediation, crisis handling, and coordination with Resident Heads and housing staff",
+        "Constructed and coordinated staff on-call schedules under coverage and availability constraints as Senior RA"
+      ],
+      "note": "Senior RA from Sep. 2024"
+    },
+    {
+      "name": "UChicago Paleontology Club",
+      "position": "Board Member, Co-President",
+      "url": "https://studentorganizations.uchicago.edu/",
+      "location": "Chicago, IL",
+      "startDate": "2022-12-01",
+      "endDate": "2025-06-30",
+      "dateText": "Dec. 2022 – Jun. 2025",
+      "highlights": [
+        "Fostered a community of paleontologists & enthusiasts by developing an online presence, hosting talks, and leading workshops",
+        "Coordinated club admin, accounts, and planning, including with collaborations with other student organizations"
       ]
     }
   ],
@@ -138,48 +189,20 @@
       "name": "Religious Syncretism & Development in Late Antiquity"
     }
   ],
-  "presentations": [
+  "publications": [
     {
-      "citation": "Youssef, J., Martinez, S., Wisniewski, A., Nations, J., & Slater, G. “Quantitative Analysis of Multivariate Diet Clarifies Ecological Diversity of Mammalian Herbivores.” Society for Integrative and Comparative Biology Annual Meeting, 2026. Oral presentation.",
-      "year": "2026"
+      "name": "Quantitative Analysis of Multivariate Diet Clarifies Ecological Diversity of Mammalian Herbivores.",
+      "authors": "Youssef, J., Martinez, S., Wisniewski, A., Nations, J., & Slater, G.",
+      "publisher": "Society for Integrative and Comparative Biology Annual Meeting",
+      "releaseDate": "2026",
+      "summary": "Oral presentation."
     },
     {
-      "citation": "Youssef, J. “A Reanalysis of Recent Pterosaur Phylogenies through Parsimony and the Bayesian Fossilized Birth–Death Process.” University of Chicago Undergraduate Research Symposium, 2025. Oral presentation",
-      "year": "2025"
-    }
-  ],
-  "volunteer": [
-    {
-      "name": "Phoenix Farms NFP",
-      "position": "Board Member",
-      "location": "Chicago, IL",
-      "dateText": "May 2026 – Current",
-      "highlights": [
-        "Contribute to development and maintenance of a community food forest supplying produce to the local community",
-        "Designed an ecologically-informed site layout for grant-funded planting of 12 fruit and nut trees based on canopy size, light, species interactions, and long-term management; collaborating with plot owners to work around constraints",
-        "Built site infrastructure and created public-facing FAQs for community partners and volunteers"
-      ]
-    },
-    {
-      "name": "Liew House",
-      "position": "Resident Assistant",
-      "location": "Chicago, IL",
-      "dateText": "Sep. 2023 – Jun. 2025",
-      "highlights": [
-        "Supported a residential community of ~100 students through weekly social programming, conflict mediation, crisis handling, and coordination with Resident Heads and housing staff",
-        "Constructed and coordinated staff on-call schedules under coverage and availability constraints as Senior RA"
-      ],
-      "note": "Senior RA from Sep. 2024"
-    },
-    {
-      "name": "UChicago Paleontology Club",
-      "position": "Board Member; Co-President",
-      "location": "Chicago, IL",
-      "dateText": "Dec. 2022 – Jun. 2025",
-      "highlights": [
-        "Fostered a community of paleontologists & enthusiasts by developing an online presence, hosting talks, and leading workshops",
-        "Coordinated club admin, accounts, and planning, including with collaborations with other student organizations"
-      ]
+      "name": "A Reanalysis of Recent Pterosaur Phylogenies through Parsimony and the Bayesian Fossilized Birth–Death Process.",
+      "authors": "Youssef, J.",
+      "publisher": "University of Chicago Undergraduate Research Symposium",
+      "releaseDate": "2025",
+      "summary": "Oral presentation"
     }
   ]
 }

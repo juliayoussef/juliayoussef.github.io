@@ -1,4 +1,4 @@
-﻿---
+---
 layout: default
 ---
 {% assign resume = site.data.resume %}
@@ -46,16 +46,16 @@ layout: default
   </section>
   <section class="cv-section" id="presentations">
     <h2>Presentations & publications</h2>
-    {% for entry in resume.presentations %}
+    {% for entry in resume.publications %}
       <div class="cv-entry">
-        <div class="cv-entry-meta"><p>{{ entry.year }}</p></div>
-        <div class="cv-entry-body"><p class="cv-citation">{{ entry.citation }}</p></div>
+        <div class="cv-entry-meta"><p>{{ entry.releaseDate }}</p></div>
+        <div class="cv-entry-body"><p class="cv-citation">{{ entry.authors }} &ldquo;{{ entry.name }}&rdquo; {{ entry.publisher }}, {{ entry.releaseDate }}. {{ entry.summary }}</p></div>
       </div>
     {% endfor %}
   </section>
   <section class="cv-section" id="community">
     <h2>Community & outreach</h2>
-    {% for entry in resume.volunteer %}{% include resume/cv_entry.liquid entry=entry %}{% endfor %}
+    {% for entry in resume.community %}{% include resume/cv_entry.liquid entry=entry %}{% endfor %}
   </section>
   <section class="cv-section" id="skills">
     <h2>Skills & interests</h2>

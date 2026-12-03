@@ -88,7 +88,8 @@ layout: default
         </div>
       </section>
 
-      {% assign latest_writing_posts = site.posts | where_exp: "post", "post.path contains '_posts/writings/'" %}
+      {% include writing_posts.liquid %}
+      {% assign latest_writing_posts = writing_posts %}
       {% if latest_writing_posts.size > 0 %}
       <section class="home-section">
         <h2 class="home-section-title">latest posts</h2>
