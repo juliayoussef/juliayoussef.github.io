@@ -14,8 +14,6 @@ home_buttons:
     url: /about/
   - label: research
     url: /research/
-  - label: writings
-    url: /writings/
   - label: cv
     url: /cv/
 featured_project_limit: 2
@@ -28,6 +26,6 @@ announcements:
 
 Welcome! I am Julia, an aspiring researcher and artist based in Hyde Park interested in vertebrate paleoecology and macroevolution. My work focuses on trying to reconstruct vertebrate ecological and evolutionary dynamics from an incomplete fossil record, particularly through large-scale morphological and ecological datasets. Broadly, I am interested in how vertebrate lineages explore possible niches given environmental and evolutionary constraints -- and how reliably we can reconstruct those dynamics from fragmented fossils, taphonomic biases, and academic artifacts. 
 
-This site gathers together my research, writing, notes, and science-related artwork - check out the navbar above to explore more. 
+This site gathers together my research and science-related artwork - check out the navbar above to explore more.
 
 The bird flying around your screen is adapted from PocketBird by Idress. Clicking them opens a small menu, where you have the option to leave sticky notes across the site that remain when you return. Try shaking the mouse over the bird to "pet" them!

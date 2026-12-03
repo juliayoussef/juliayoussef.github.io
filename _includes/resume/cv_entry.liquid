@@ -1,0 +1,23 @@
+{% assign entry = include.entry %}
+<div class="cv-entry">
+  <div class="cv-entry-meta">
+    <p>{{ entry.dateText }}</p>
+    <p>{{ entry.location }}</p>
+    {% if entry.note %}<p class="cv-entry-note">{{ entry.note }}</p>{% endif %}
+  </div>
+  <div class="cv-entry-body">
+    <h3>{{ entry.name }}</h3>
+    <p class="cv-role">{{ entry.position }}</p>
+    {% if entry.summary %}<p class="cv-project-title">{{ entry.summary }}</p>{% endif %}
+    {% if entry.highlights.size > 0 %}
+      <ul>{% for detail in entry.highlights %}<li>{{ detail }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% for project in entry.projects %}
+      <div class="cv-project">
+        <h4>{{ project.name }}</h4>
+        {% if project.status %}<p class="cv-project-status">{{ project.status }}</p>{% endif %}
+        <ul>{% for detail in project.highlights %}<li>{{ detail }}</li>{% endfor %}</ul>
+      </div>
+    {% endfor %}
+  </div>
+</div>
